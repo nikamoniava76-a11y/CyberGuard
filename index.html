@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="CyberGuard helps you check suspicious links before you click.">
+  <title>CyberGuard — Stay Safe. Browse Smart.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">C</span> CYBER<span>GUARD</span></a><nav><a href="#scanner">Scanner</a><a href="#learn">Learn</a><a href="#about">About</a></nav><span class="secure-pill"><i></i> SECURITY CENTER</span></header>
+<main>
+<section class="hero">
+  <div class="hero-grid"></div><div class="hero-content">
+    <div class="eyebrow"><span></span> YOUR FIRST LINE OF DIGITAL DEFENCE</div>
+    <h1>Stay Safe.<br><em>Browse Smart.</em></h1>
+    <p>Check any link before you click it. Get clear risk signals and make smarter decisions online.</p>
+    <a class="primary-link" href="#scanner">CHECK A LINK <span>↘</span></a>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="shield"><div class="shield-inner">✓</div></div><div class="scan-line"></div><span class="float-tag tag-one">THREAT DETECTION</span><span class="float-tag tag-two">REAL-TIME SIGNALS</span></div>
+  <div class="hero-foot"><span>01 / LINK INTELLIGENCE</span><span>PROTECT YOUR DIGITAL WORLD</span></div>
+</section>
+<section class="scanner-section section" id="scanner">
+  <div class="section-kicker">01 — URL ANALYSIS</div><div class="section-heading"><div><h2>Check before<br>you <em>connect.</em></h2></div><p>Paste a link below. CyberGuard checks its structure and, when configured, looks up its existing reputation with VirusTotal.</p></div>
+  <div class="scan-panel"><div class="panel-top"><span><i class="live-dot"></i> SCANNER READY</span><span>HTTP / HTTPS</span></div>
+    <form id="scan-form"><label for="url-input">WEBSITE URL</label><div class="url-field"><span class="link-icon">↗</span><input id="url-input" type="url" placeholder="https://example.com" autocomplete="url" required maxlength="2048"><button type="button" id="paste-btn" class="paste-btn">PASTE</button></div><button class="scan-btn" id="scan-btn" type="submit"><span class="btn-label">SCAN URL</span><span>→</span></button><p class="form-note">Your link is checked as text. CyberGuard does not open or visit the submitted website.</p></form>
+    <div id="loading" class="loading hidden"><div class="loader"></div><span>ANALYSING LINK SIGNALS...</span></div>
+    <div id="error" class="error hidden" role="alert"></div>
+    <section id="result" class="result hidden" aria-live="polite"></section>
+  </div>
+  <div class="history-wrap"><div class="history-title"><h3>Recent scans</h3><button id="clear-history" class="text-btn">CLEAR HISTORY</button></div><div id="history" class="history-empty">Your recent checks will appear here on this device.</div></div>
+</section>
+<section class="learn-section section" id="learn"><div class="section-kicker">02 — KNOW THE SIGNALS</div><div class="section-heading"><h2>Think like a<br><em>cyber defender.</em></h2><p>A few small habits can make a big difference to your online safety.</p></div>
+<div class="learn-grid"><article class="learn-card"><span class="card-number">01</span><div class="learn-icon">⌁</div><h3>Spot the fake</h3><p>Phishing links can imitate familiar brands. Look closely for misspellings, strange subdomains, and unexpected requests.</p></article><article class="learn-card"><span class="card-number">02</span><div class="learn-icon">◎</div><h3>Check the context</h3><p>Be cautious with urgent messages, unexpected prizes, account warnings, or links from unknown senders.</p></article><article class="learn-card"><span class="card-number">03</span><div class="learn-icon">◇</div><h3>Protect your details</h3><p>Never share passwords, payment details, or one-time codes through a link you did not expect.</p></article></div>
+</section>
+<section class="about-section section" id="about"><div class="section-kicker">03 — ABOUT CYBERGUARD</div><div class="about-box"><div><h2>Awareness is<br>your <em>best defence.</em></h2></div><div><p>CyberGuard is a link-awareness tool designed to help people pause and evaluate suspicious URLs. It combines basic URL pattern checks with optional threat-intelligence reputation data.</p><p class="small-note">No automated scanner can guarantee a website is safe. Results may be incomplete or out of date. When in doubt, use the organisation's official app or type its known web address yourself.</p></div></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">C</span> CYBER<span>GUARD</span></a><span>STAY ALERT. STAY INFORMED.</span><span>© 2026 CYBERGUARD</span></footer>
+</body></html>
